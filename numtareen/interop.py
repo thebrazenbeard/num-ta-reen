@@ -23,6 +23,8 @@ from typing import Any
 from .engine import AmbiguityOverflowError, DATA_DIR, DataError, Translator, UnknownTermError
 
 
+import utils.transport
+import utils.session
 SCHEMA = "unvtrslr-reference-evidence-v1"
 SOURCE_BASELINE_COMMIT = "cdfbea09cc8b4a1648cde733953986c7d694d496"
 ORIGIN_REPO = "thebrazenbeard/num-ta-reen"
